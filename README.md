@@ -10,7 +10,7 @@ Run one small public service (a link shortener) the way a small platform team wo
 
 ## Hardware
 
-Lenovo ThinkCentre M710q (Core i5-7500, 16 GB RAM, 256 GB SSD). Proxmox host with a two-VM k3s cluster.
+Lenovo ThinkCentre M710q (Core i3-7100, 32 GB RAM, 512 GB M.2 SSD). Proxmox host with a two-VM k3s cluster.
 
 ## Target architecture
 
